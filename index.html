@@ -76,6 +76,30 @@
     }
 
     .mobile-menu-btn{display:none;background:none;border:0;color:var(--text);font-size:22px;cursor:pointer}
+    /* ================= LOGO IMAGE STYLING ================= */
+
+.logo-img {
+  width: 90px;                 /* adjust if needed */
+  height: auto;
+  border-radius: 16px;         /* smooth rounded edges */
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.08); /* subtle glass bg */
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(212, 175, 55, 0.35); /* gold border */
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.logo-img:hover {
+  transform: scale(1.08);
+  box-shadow: 
+    0 0 12px rgba(212,175,55,0.6),
+    0 0 30px rgba(212,175,55,0.35);
+  background: rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+}
+
 
     /* ---------- Hero (dark premium) ---------- */
 .hero{
@@ -429,3 +453,4 @@
   </script>
 </body>
 </html>
+
