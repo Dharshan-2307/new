@@ -78,18 +78,29 @@
     .mobile-menu-btn{display:none;background:none;border:0;color:var(--text);font-size:22px;cursor:pointer}
 
     /* ---------- Hero (dark premium) ---------- */
-    .hero{
-      min-height:72vh;
-      display:flex;align-items:center;justify-content:center;text-align:center;
-      padding:6rem 0;
-      position:relative;
-      overflow:hidden;
-      background:
-        linear-gradient(180deg, rgba(12,18,30,0.6), rgba(6,8,12,0.6)),
-        url("https://images.unsplash.com/photo-1529338296731-6f1a1fb0d4b8?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=4a9b3a0b3f7a7c3d65f1d7b9e8a8d9f6");
-      background-size:cover; background-position:center;
-      color:var(--text);
-    }
+.hero{
+  min-height:72vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:6rem 0;
+  position:relative;
+  overflow:hidden;
+
+  background:
+    linear-gradient(
+      rgba(6,8,12,0.65),
+      rgba(6,8,12,0.75)
+    ),
+    url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=2000&q=90");
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+
 
     .hero::after{
       content:'';position:absolute;inset:0;
@@ -113,6 +124,14 @@
       box-shadow:0 16px 40px var(--gold-glow);
       border:1px solid rgba(247,215,116,0.12);
     }
+.hero-logo{
+  width:72px;
+  height:auto;
+  margin-bottom:18px;
+  opacity:0.95;
+  filter: drop-shadow(0 8px 24px rgba(0,0,0,0.45));
+}
+
 
     /* ---------- Sections ---------- */
     .section{padding:64px 0}
@@ -228,6 +247,8 @@
   <!-- HERO -->
   <section class="hero">
     <div class="container">
+<img src="logo.jpeg" alt="Nysa Logo" class="hero-logo" />
+
       <h1>Content & Communication That Works</h1>
       <p>We provide copywriting, content calendars, management, and web creation — everything a brand needs to communicate clearly and convert effectively.</p>
       <a class="cta-button" href="#contact">Get Started</a>
